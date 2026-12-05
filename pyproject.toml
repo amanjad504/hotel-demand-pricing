@@ -1,0 +1,30 @@
+[project]
+name = "hotel-demand-pricing"
+version = "0.1.0"
+description = "Hotel demand forecasting, cancellation modelling and revenue-maximising dynamic pricing on public booking data"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "statsmodels>=0.15.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "hotel_rm"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
